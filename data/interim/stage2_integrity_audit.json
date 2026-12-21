@@ -1,0 +1,1043 @@
+{
+  "generated_at_utc": "2026-12-14T04:02:48.014953+00:00",
+  "stage1_checks": {
+    "backend_dir": true,
+    "frontend_dir": true,
+    "alembic_dir": false,
+    "global_regulatory_targets_json": false
+  },
+  "documentation_files": {
+    "docs/datasets/DATA_SOURCE_REGISTER.md": {
+      "exists": true,
+      "size_bytes": 3017
+    },
+    "docs/datasets/DATASET_INSPECTION_REPORT.md": {
+      "exists": true,
+      "size_bytes": 4108
+    },
+    "docs/datasets/DATA_DICTIONARY.md": {
+      "exists": true,
+      "size_bytes": 2315
+    },
+    "docs/datasets/DATA_PROVENANCE_POLICY.md": {
+      "exists": true,
+      "size_bytes": 1566
+    },
+    "docs/datasets/DATA_SCIENTIFIC_SUITABILITY.md": {
+      "exists": true,
+      "size_bytes": 1172
+    },
+    "docs/datasets/DATA_GAPS_AND_ACQUISITION_PLAN.md": {
+      "exists": true,
+      "size_bytes": 1180
+    },
+    "docs/datasets/DATASET_COVERAGE_MATRIX.md": {
+      "exists": true,
+      "size_bytes": 4573
+    },
+    "docs/datasets/DATASET_COMPARISON.md": {
+      "exists": true,
+      "size_bytes": 2850
+    },
+    "docs/datasets/DATA_ACQUISITION_LOG.md": {
+      "exists": true,
+      "size_bytes": 1609
+    },
+    "docs/datasets/REGULATORY_REFERENCE_EGYPT.md": {
+      "exists": true,
+      "size_bytes": 4203
+    },
+    "docs/datasets/FINAL_DATA_PORTFOLIO_SIGNOFF.md": {
+      "exists": true,
+      "size_bytes": 2636
+    },
+    "PROJECT_STATUS.md": {
+      "exists": true,
+      "size_bytes": 1333
+    }
+  },
+  "decree_182_2025_pdf": {
+    "exists": true,
+    "size_bytes": 3587756,
+    "sha256": "160dd50810d0242a30592c80f54c8c9a8e1ef581775a062c0cfdeab9a5bc72dc",
+    "extractor_used": null,
+    "page_count": 0,
+    "extracted_text_chars": 0,
+    "is_scanned_image_only": true,
+    "pages_preview": [],
+    "extractor_error": "No module named 'pypdf'"
+  },
+  "raw_files": [
+    {
+      "path": "data/raw/mendeley_bjcs3rsfph_v1_data.xlsx",
+      "size_bytes": 118682,
+      "expected_sha256": "d14ca4eb737a77d2aa139f4a36f86cfffb87976dfcd15f0177f669a438c83281",
+      "actual_sha256": "d14ca4eb737a77d2aa139f4a36f86cfffb87976dfcd15f0177f669a438c83281",
+      "hash_match": true,
+      "status": "VERIFIED",
+      "sheets": {
+        "最终数据": {
+          "rows": 1704,
+          "cols": 10,
+          "headers": [
+            "Date",
+            "Water Temperature",
+            "Inflow",
+            "Turbidity",
+            "pH",
+            "Ammonia Nitrogen",
+            "Coagulant Dosage",
+            "Pre-ozonation",
+            "Effluent Turbidity of Sedimentation Tank",
+            "Effluent Turbidity of Sand Filter"
+          ],
+          "dtypes": {
+            "Date": "str",
+            "Water Temperature": "float64",
+            "Inflow": "int64",
+            "Turbidity": "float64",
+            "pH": "float64",
+            "Ammonia Nitrogen": "float64",
+            "Coagulant Dosage": "float64",
+            "Pre-ozonation": "float64",
+            "Effluent Turbidity of Sedimentation Tank": "float64",
+            "Effluent Turbidity of Sand Filter": "float64"
+          },
+          "missing_total": 0,
+          "duplicate_rows": 0,
+          "numeric_ranges": {
+            "Water Temperature": {
+              "min": 4.0,
+              "max": 32.2
+            },
+            "Inflow": {
+              "min": 90464.0,
+              "max": 193047.0
+            },
+            "Turbidity": {
+              "min": 7.2,
+              "max": 43.71
+            },
+            "pH": {
+              "min": 7.59,
+              "max": 8.28
+            },
+            "Ammonia Nitrogen": {
+              "min": 0.07,
+              "max": 0.7
+            },
+            "Coagulant Dosage": {
+              "min": 29.0,
+              "max": 81.3
+            },
+            "Pre-ozonation": {
+              "min": 0.48,
+              "max": 0.93
+            },
+            "Effluent Turbidity of Sedimentation Tank": {
+              "min": 0.07,
+              "max": 2.0
+            },
+            "Effluent Turbidity of Sand Filter": {
+              "min": 0.05,
+              "max": 0.22
+            }
+          }
+        },
+        "异常统计": {
+          "rows": 24,
+          "cols": 3,
+          "headers": [
+            "Unnamed: 0",
+            "异常点数",
+            "占比(%)"
+          ],
+          "dtypes": {
+            "Unnamed: 0": "str",
+            "异常点数": "int64",
+            "占比(%)": "float64"
+          },
+          "missing_total": 0,
+          "duplicate_rows": 0,
+          "numeric_ranges": {
+            "异常点数": {
+              "min": 0.0,
+              "max": 48.0
+            },
+            "占比(%)": {
+              "min": 0.0,
+              "max": 2.82
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "data/raw/ds004_moringa_zenodo_21652410/DataSet.xlsx",
+      "size_bytes": 125004,
+      "expected_sha256": "b6195ae967fd027af62c450c505b2d71be208c6577d22d96f9bb303d4c807bbe",
+      "actual_sha256": "b6195ae967fd027af62c450c505b2d71be208c6577d22d96f9bb303d4c807bbe",
+      "hash_match": true,
+      "status": "VERIFIED",
+      "sheets": {
+        "Planilha1": {
+          "rows": 3528,
+          "cols": 7,
+          "headers": [
+            "Sampling date (YYYY-MM-DD)",
+            "Mixing speed (rpm)",
+            "Mixing time (s)",
+            "Coagulant concentration (mg/L)",
+            "Sedimentation time (min)",
+            "Trial number (-)",
+            "Turbidity (NTU)"
+          ],
+          "dtypes": {
+            "Sampling date (YYYY-MM-DD)": "str",
+            "Mixing speed (rpm)": "int64",
+            "Mixing time (s)": "int64",
+            "Coagulant concentration (mg/L)": "int64",
+            "Sedimentation time (min)": "int64",
+            "Trial number (-)": "int64",
+            "Turbidity (NTU)": "float64"
+          },
+          "missing_total": 0,
+          "duplicate_rows": 0,
+          "numeric_ranges": {
+            "Mixing speed (rpm)": {
+              "min": 82.0,
+              "max": 151.0
+            },
+            "Mixing time (s)": {
+              "min": 71.0,
+              "max": 450.0
+            },
+            "Coagulant concentration (mg/L)": {
+              "min": 40.0,
+              "max": 350.0
+            },
+            "Sedimentation time (min)": {
+              "min": 0.0,
+              "max": 60.0
+            },
+            "Trial number (-)": {
+              "min": 1.0,
+              "max": 3.0
+            },
+            "Turbidity (NTU)": {
+              "min": 7.6,
+              "max": 293.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "data/raw/ds004_moringa_zenodo_21652410/README.txt",
+      "size_bytes": 2482,
+      "expected_sha256": "6083c91e748649771e9d667578f1a174b3cd170b23f3f8d85132c85a79d4dd37",
+      "actual_sha256": "6083c91e748649771e9d667578f1a174b3cd170b23f3f8d85132c85a79d4dd37",
+      "hash_match": true,
+      "status": "VERIFIED",
+      "sheets": {}
+    },
+    {
+      "path": "data/raw/ds005_baghdad_zenodo_22817262/kadhimiya_operational_water_quality_2022_2026.xlsx",
+      "size_bytes": 119021,
+      "expected_sha256": "501d8ba73b969a66476697ae2b6efed1cf9bf731fd161d06c6139085ae743517",
+      "actual_sha256": "501d8ba73b969a66476697ae2b6efed1cf9bf731fd161d06c6139085ae743517",
+      "hash_match": true,
+      "status": "VERIFIED",
+      "sheets": {
+        "Sheet1": {
+          "rows": 1224,
+          "cols": 17,
+          "headers": [
+            "Date",
+            "(°C)_raw",
+            "(°C)_final",
+            "Turb(NTU)_raw",
+            "Turb(NTU)_final",
+            "Al_raw",
+            "Al_final",
+            "TDS_raw",
+            "TDS_final",
+            "pH_raw",
+            "pH_final",
+            "Chlorine_raw",
+            "Chlorine_final",
+            "Alkalinity_raw",
+            "Alkalinity_final",
+            "Cond(us/cm)_raw",
+            "Cond(us/cm)_final"
+          ],
+          "dtypes": {
+            "Date": "datetime64[us]",
+            "(°C)_raw": "int64",
+            "(°C)_final": "int64",
+            "Turb(NTU)_raw": "int64",
+            "Turb(NTU)_final": "float64",
+            "Al_raw": "int64",
+            "Al_final": "float64",
+            "TDS_raw": "int64",
+            "TDS_final": "int64",
+            "pH_raw": "float64",
+            "pH_final": "float64",
+            "Chlorine_raw": "int64",
+            "Chlorine_final": "float64",
+            "Alkalinity_raw": "int64",
+            "Alkalinity_final": "int64",
+            "Cond(us/cm)_raw": "int64",
+            "Cond(us/cm)_final": "int64"
+          },
+          "missing_total": 0,
+          "duplicate_rows": 0,
+          "numeric_ranges": {
+            "(°C)_raw": {
+              "min": 18.0,
+              "max": 28.0
+            },
+            "(°C)_final": {
+              "min": 18.0,
+              "max": 28.0
+            },
+            "Turb(NTU)_raw": {
+              "min": 9.0,
+              "max": 860.0
+            },
+            "Turb(NTU)_final": {
+              "min": 0.1,
+              "max": 26.0
+            },
+            "Al_raw": {
+              "min": 0.0,
+              "max": 0.0
+            },
+            "Al_final": {
+              "min": 0.02,
+              "max": 0.14
+            },
+            "TDS_raw": {
+              "min": 320.0,
+              "max": 1019.0
+            },
+            "TDS_final": {
+              "min": 341.0,
+              "max": 1026.0
+            },
+            "pH_raw": {
+              "min": 7.34,
+              "max": 8.1
+            },
+            "pH_final": {
+              "min": 6.71,
+              "max": 7.8
+            },
+            "Chlorine_raw": {
+              "min": 0.0,
+              "max": 0.0
+            },
+            "Chlorine_final": {
+              "min": 0.94,
+              "max": 4.5
+            },
+            "Alkalinity_raw": {
+              "min": 110.0,
+              "max": 186.0
+            },
+            "Alkalinity_final": {
+              "min": 94.0,
+              "max": 175.0
+            },
+            "Cond(us/cm)_raw": {
+              "min": 491.0,
+              "max": 1513.0
+            },
+            "Cond(us/cm)_final": {
+              "min": 522.0,
+              "max": 1533.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "data/raw/ds005_baghdad_zenodo_22817262/karama_operational_water_quality_2022_2026.xlsx",
+      "size_bytes": 123860,
+      "expected_sha256": "cf792bdabea50a7caf79e1e226fe542d1d38676d51fa5b4b4a14f9c5bd2c3a26",
+      "actual_sha256": "cf792bdabea50a7caf79e1e226fe542d1d38676d51fa5b4b4a14f9c5bd2c3a26",
+      "hash_match": true,
+      "status": "VERIFIED",
+      "sheets": {
+        "Sheet1": {
+          "rows": 1130,
+          "cols": 17,
+          "headers": [
+            "Date",
+            "(°C)_raw",
+            "(°C)_final",
+            "Turb(NTU)_raw",
+            "Turb(NTU)_final",
+            "Al_raw",
+            "Al_final",
+            "TDS_raw",
+            "TDS_final",
+            "pH_raw",
+            "pH_final",
+            "Chlorine_raw",
+            "Chlorine_final",
+            "Alkalinity_raw",
+            "Alkalinity_final",
+            "Cond(us/cm)_raw",
+            "Cond(us/cm)_final"
+          ],
+          "dtypes": {
+            "Date": "object",
+            "(°C)_raw": "int64",
+            "(°C)_final": "int64",
+            "Turb(NTU)_raw": "float64",
+            "Turb(NTU)_final": "float64",
+            "Al_raw": "int64",
+            "Al_final": "float64",
+            "TDS_raw": "int64",
+            "TDS_final": "int64",
+            "pH_raw": "float64",
+            "pH_final": "float64",
+            "Chlorine_raw": "int64",
+            "Chlorine_final": "float64",
+            "Alkalinity_raw": "int64",
+            "Alkalinity_final": "int64",
+            "Cond(us/cm)_raw": "int64",
+            "Cond(us/cm)_final": "int64"
+          },
+          "missing_total": 0,
+          "duplicate_rows": 0,
+          "numeric_ranges": {
+            "(°C)_raw": {
+              "min": 10.0,
+              "max": 35.0
+            },
+            "(°C)_final": {
+              "min": 9.0,
+              "max": 35.0
+            },
+            "Turb(NTU)_raw": {
+              "min": 4.7,
+              "max": 1660.0
+            },
+            "Turb(NTU)_final": {
+              "min": 0.3,
+              "max": 34.0
+            },
+            "Al_raw": {
+              "min": 0.0,
+              "max": 0.0
+            },
+            "Al_final": {
+              "min": 0.03,
+              "max": 0.17
+            },
+            "TDS_raw": {
+              "min": 291.0,
+              "max": 953.0
+            },
+            "TDS_final": {
+              "min": 292.0,
+              "max": 948.0
+            },
+            "pH_raw": {
+              "min": 7.65,
+              "max": 8.3
+            },
+            "pH_final": {
+              "min": 7.12,
+              "max": 8.0
+            },
+            "Chlorine_raw": {
+              "min": 0.0,
+              "max": 0.0
+            },
+            "Chlorine_final": {
+              "min": 1.0,
+              "max": 4.71
+            },
+            "Alkalinity_raw": {
+              "min": 115.0,
+              "max": 199.0
+            },
+            "Alkalinity_final": {
+              "min": 105.0,
+              "max": 189.0
+            },
+            "Cond(us/cm)_raw": {
+              "min": 526.0,
+              "max": 1465.0
+            },
+            "Cond(us/cm)_final": {
+              "min": 530.0,
+              "max": 1458.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "data/raw/ds005_baghdad_zenodo_22817262/resafa_operational_water_quality_2022_2026.xlsx",
+      "size_bytes": 128226,
+      "expected_sha256": "4a56d926fc842801aec588a081ecceda3add06ba9783e0a11ae80b00b1c52ecc",
+      "actual_sha256": "4a56d926fc842801aec588a081ecceda3add06ba9783e0a11ae80b00b1c52ecc",
+      "hash_match": true,
+      "status": "VERIFIED",
+      "sheets": {
+        "Unified": {
+          "rows": 1250,
+          "cols": 17,
+          "headers": [
+            "Date",
+            "(°C)_raw",
+            "(°C)_final",
+            "Turb(NTU)_raw",
+            "Turb(NTU)_final",
+            "Al_raw",
+            "Al_final",
+            "TDS_raw",
+            "TDS_final",
+            "pH_raw",
+            "pH_final",
+            "Chlorine_raw",
+            "Chlorine_final",
+            "Alkalinity_raw",
+            "Alkalinity_final",
+            "Cond(us/cm)_raw",
+            "Cond(us/cm)_final"
+          ],
+          "dtypes": {
+            "Date": "datetime64[us]",
+            "(°C)_raw": "int64",
+            "(°C)_final": "int64",
+            "Turb(NTU)_raw": "int64",
+            "Turb(NTU)_final": "float64",
+            "Al_raw": "int64",
+            "Al_final": "float64",
+            "TDS_raw": "int64",
+            "TDS_final": "int64",
+            "pH_raw": "float64",
+            "pH_final": "float64",
+            "Chlorine_raw": "int64",
+            "Chlorine_final": "float64",
+            "Alkalinity_raw": "int64",
+            "Alkalinity_final": "int64",
+            "Cond(us/cm)_raw": "int64",
+            "Cond(us/cm)_final": "int64"
+          },
+          "missing_total": 0,
+          "duplicate_rows": 0,
+          "numeric_ranges": {
+            "(°C)_raw": {
+              "min": 9.0,
+              "max": 32.0
+            },
+            "(°C)_final": {
+              "min": 11.0,
+              "max": 33.0
+            },
+            "Turb(NTU)_raw": {
+              "min": 12.0,
+              "max": 1600.0
+            },
+            "Turb(NTU)_final": {
+              "min": 0.1,
+              "max": 8.9
+            },
+            "Al_raw": {
+              "min": 0.0,
+              "max": 0.0
+            },
+            "Al_final": {
+              "min": 0.02,
+              "max": 0.24
+            },
+            "TDS_raw": {
+              "min": 329.0,
+              "max": 903.0
+            },
+            "TDS_final": {
+              "min": 332.0,
+              "max": 842.0
+            },
+            "pH_raw": {
+              "min": 7.54,
+              "max": 8.34
+            },
+            "pH_final": {
+              "min": 7.22,
+              "max": 8.09
+            },
+            "Chlorine_raw": {
+              "min": 0.0,
+              "max": 0.0
+            },
+            "Chlorine_final": {
+              "min": 0.01,
+              "max": 4.7
+            },
+            "Alkalinity_raw": {
+              "min": 116.0,
+              "max": 167.0
+            },
+            "Alkalinity_final": {
+              "min": 118.0,
+              "max": 159.0
+            },
+            "Cond(us/cm)_raw": {
+              "min": 491.0,
+              "max": 1327.0
+            },
+            "Cond(us/cm)_final": {
+              "min": 495.0,
+              "max": 1247.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "data/raw/ds005_baghdad_zenodo_22817262/tarmyya_operational_water_quality_2022_2026.xlsx",
+      "size_bytes": 111328,
+      "expected_sha256": "6358527fcbfe0c513deb46f9b432f4f8004376a6271b4fa9d7bca5cea88027a8",
+      "actual_sha256": "6358527fcbfe0c513deb46f9b432f4f8004376a6271b4fa9d7bca5cea88027a8",
+      "hash_match": true,
+      "status": "VERIFIED",
+      "sheets": {
+        "Sheet1": {
+          "rows": 1206,
+          "cols": 17,
+          "headers": [
+            "Date",
+            "(°C)_raw",
+            "(°C)_final",
+            "Turb(NTU)_raw",
+            "Turb(NTU)_final",
+            "Al_raw",
+            "Al_final",
+            "TDS_raw",
+            "TDS_final",
+            "pH_raw",
+            "pH_final",
+            "Chlorine_raw",
+            "Chlorine_final",
+            "Alkalinity_raw",
+            "Alkalinity_final",
+            "Cond(us/cm)_raw",
+            "Cond(us/cm)_final"
+          ],
+          "dtypes": {
+            "Date": "datetime64[us]",
+            "(°C)_raw": "int64",
+            "(°C)_final": "int64",
+            "Turb(NTU)_raw": "int64",
+            "Turb(NTU)_final": "float64",
+            "Al_raw": "int64",
+            "Al_final": "float64",
+            "TDS_raw": "int64",
+            "TDS_final": "int64",
+            "pH_raw": "float64",
+            "pH_final": "float64",
+            "Chlorine_raw": "int64",
+            "Chlorine_final": "float64",
+            "Alkalinity_raw": "int64",
+            "Alkalinity_final": "int64",
+            "Cond(us/cm)_raw": "int64",
+            "Cond(us/cm)_final": "int64"
+          },
+          "missing_total": 0,
+          "duplicate_rows": 0,
+          "numeric_ranges": {
+            "(°C)_raw": {
+              "min": 14.0,
+              "max": 33.0
+            },
+            "(°C)_final": {
+              "min": 14.0,
+              "max": 32.0
+            },
+            "Turb(NTU)_raw": {
+              "min": 10.0,
+              "max": 2000.0
+            },
+            "Turb(NTU)_final": {
+              "min": 0.2,
+              "max": 130.0
+            },
+            "Al_raw": {
+              "min": 0.0,
+              "max": 0.0
+            },
+            "Al_final": {
+              "min": 0.01,
+              "max": 0.19
+            },
+            "TDS_raw": {
+              "min": 270.0,
+              "max": 690.0
+            },
+            "TDS_final": {
+              "min": 290.0,
+              "max": 630.0
+            },
+            "pH_raw": {
+              "min": 7.4,
+              "max": 8.3
+            },
+            "pH_final": {
+              "min": 7.4,
+              "max": 8.1
+            },
+            "Chlorine_raw": {
+              "min": 0.0,
+              "max": 0.0
+            },
+            "Chlorine_final": {
+              "min": 0.2,
+              "max": 4.0
+            },
+            "Alkalinity_raw": {
+              "min": 83.0,
+              "max": 162.0
+            },
+            "Alkalinity_final": {
+              "min": 80.0,
+              "max": 154.0
+            },
+            "Cond(us/cm)_raw": {
+              "min": 430.0,
+              "max": 1040.0
+            },
+            "Cond(us/cm)_final": {
+              "min": 460.0,
+              "max": 1000.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "data/raw/ds005_baghdad_zenodo_22817262/jar_test_alum_dosing_data.xlsx",
+      "size_bytes": 10257,
+      "expected_sha256": "8dac3ef529b32ca49ee7dcab5f07add5b864efac08c3b82cecfe2bd98a4f56b3",
+      "actual_sha256": "8dac3ef529b32ca49ee7dcab5f07add5b864efac08c3b82cecfe2bd98a4f56b3",
+      "hash_match": true,
+      "status": "VERIFIED",
+      "sheets": {
+        "Jar_Test_Data": {
+          "rows": 86,
+          "cols": 2,
+          "headers": [
+            "Turbidity (NTU)",
+            "Alum Dose (mg/L)"
+          ],
+          "dtypes": {
+            "Turbidity (NTU)": "int64",
+            "Alum Dose (mg/L)": "int64"
+          },
+          "missing_total": 0,
+          "duplicate_rows": 0,
+          "numeric_ranges": {
+            "Turbidity (NTU)": {
+              "min": 20.0,
+              "max": 5500.0
+            },
+            "Alum Dose (mg/L)": {
+              "min": 5.0,
+              "max": 108.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "data/raw/ds005_baghdad_zenodo_22817262/alum_and_polymer_dosing_reference.xlsx",
+      "size_bytes": 10584,
+      "expected_sha256": "1d01eb0f35744c983f71d3e086f8ac3a4af2923f6afee86053b2a543b6197d56",
+      "actual_sha256": "1d01eb0f35744c983f71d3e086f8ac3a4af2923f6afee86053b2a543b6197d56",
+      "hash_match": true,
+      "status": "VERIFIED",
+      "sheets": {
+        "Sheet1": {
+          "rows": 6,
+          "cols": 5,
+          "headers": [
+            "Raw Water Turbidity (NTU)",
+            "PST Alum Dose mg/L (M0)",
+            "PST Polymer Dose mg/L (M1)",
+            "Clarifier Alum Dose mg/L (M2B)",
+            "Clarifier Polymer Dose mg/L (M3)"
+          ],
+          "dtypes": {
+            "Raw Water Turbidity (NTU)": "str",
+            "PST Alum Dose mg/L (M0)": "int64",
+            "PST Polymer Dose mg/L (M1)": "float64",
+            "Clarifier Alum Dose mg/L (M2B)": "int64",
+            "Clarifier Polymer Dose mg/L (M3)": "float64"
+          },
+          "missing_total": 0,
+          "duplicate_rows": 0,
+          "numeric_ranges": {
+            "PST Alum Dose mg/L (M0)": {
+              "min": 20.0,
+              "max": 40.0
+            },
+            "PST Polymer Dose mg/L (M1)": {
+              "min": 0.0,
+              "max": 0.2
+            },
+            "Clarifier Alum Dose mg/L (M2B)": {
+              "min": 0.0,
+              "max": 30.0
+            },
+            "Clarifier Polymer Dose mg/L (M3)": {
+              "min": 0.0,
+              "max": 0.05
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "data/raw/ds005_baghdad_zenodo_22817262/chlorine_dose_target_rules.xlsx",
+      "size_bytes": 9216,
+      "expected_sha256": "6ab2f9c90d40f887bceb56fdcc312f82565bc2a831e9b2003272efdcc288b355",
+      "actual_sha256": "6ab2f9c90d40f887bceb56fdcc312f82565bc2a831e9b2003272efdcc288b355",
+      "hash_match": true,
+      "status": "VERIFIED",
+      "sheets": {
+        "Chlorine_Dose_Table": {
+          "rows": 10,
+          "cols": 5,
+          "headers": [
+            "Temperature (°C)",
+            "Turbidity (NTU)",
+            "pH ≤ 7.5 (mg/L)",
+            "pH 7.6–8.0 (mg/L)",
+            "pH > 8.0 (mg/L)"
+          ],
+          "dtypes": {
+            "Temperature (°C)": "str",
+            "Turbidity (NTU)": "str",
+            "pH ≤ 7.5 (mg/L)": "float64",
+            "pH 7.6–8.0 (mg/L)": "float64",
+            "pH > 8.0 (mg/L)": "float64"
+          },
+          "missing_total": 0,
+          "duplicate_rows": 0,
+          "numeric_ranges": {
+            "pH ≤ 7.5 (mg/L)": {
+              "min": 1.5,
+              "max": 2.9
+            },
+            "pH 7.6–8.0 (mg/L)": {
+              "min": 1.7,
+              "max": 3.4
+            },
+            "pH > 8.0 (mg/L)": {
+              "min": 2.0,
+              "max": 3.8
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "data/raw/ds005_baghdad_zenodo_22817262/dosing_pump_settings.xlsx",
+      "size_bytes": 1006688,
+      "expected_sha256": "14404f23e9a0343025ebd058c36fed2c1e5619622c6c48ba2208ba31d8b7ab9a",
+      "actual_sha256": "14404f23e9a0343025ebd058c36fed2c1e5619622c6c48ba2208ba31d8b7ab9a",
+      "hash_match": true,
+      "status": "VERIFIED",
+      "sheets": {
+        "Water_Treatment_Data": {
+          "rows": 6,
+          "cols": 5,
+          "headers": [
+            "Dose",
+            "Small Pump Stroke (0.1 Concentration)",
+            "Small Pump Stroke (0.2 Concentration)",
+            "Large Pump Stroke (0.2 Concentration)",
+            "Large Pump Stroke (0.1 Concentration)"
+          ],
+          "dtypes": {
+            "Dose": "float64",
+            "Small Pump Stroke (0.1 Concentration)": "float64",
+            "Small Pump Stroke (0.2 Concentration)": "float64",
+            "Large Pump Stroke (0.2 Concentration)": "float64",
+            "Large Pump Stroke (0.1 Concentration)": "float64"
+          },
+          "missing_total": 0,
+          "duplicate_rows": 0,
+          "numeric_ranges": {
+            "Dose": {
+              "min": 0.01,
+              "max": 0.2
+            },
+            "Small Pump Stroke (0.1 Concentration)": {
+              "min": 27.8,
+              "max": 556.0
+            },
+            "Small Pump Stroke (0.2 Concentration)": {
+              "min": 13.9,
+              "max": 278.0
+            },
+            "Large Pump Stroke (0.2 Concentration)": {
+              "min": 5.45,
+              "max": 109.0
+            },
+            "Large Pump Stroke (0.1 Concentration)": {
+              "min": 10.9,
+              "max": 218.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "data/raw/ds005_baghdad_zenodo_22817262/drinking_water_reference_limits.xlsx",
+      "size_bytes": 9564,
+      "expected_sha256": "0e686ef226c75311e68cbf8afbe588a0a365b0ed9b7708536f3c683edb3eb6eb",
+      "actual_sha256": "0e686ef226c75311e68cbf8afbe588a0a365b0ed9b7708536f3c683edb3eb6eb",
+      "hash_match": true,
+      "status": "VERIFIED",
+      "sheets": {
+        "Sheet1": {
+          "rows": 8,
+          "cols": 3,
+          "headers": [
+            "Parameter",
+            "Unit",
+            "Acceptable Range"
+          ],
+          "dtypes": {
+            "Parameter": "str",
+            "Unit": "str",
+            "Acceptable Range": "str"
+          },
+          "missing_total": 0,
+          "duplicate_rows": 0,
+          "numeric_ranges": {}
+        }
+      }
+    },
+    {
+      "path": "data/raw/ds005_baghdad_zenodo_22817262/station_capacity_and_chemical_consumption.xlsx",
+      "size_bytes": 9562,
+      "expected_sha256": "c4f872c4d3d2fd69b43f6931afbb6d8f4a8630fe68d296871009827b1e05a881",
+      "actual_sha256": "c4f872c4d3d2fd69b43f6931afbb6d8f4a8630fe68d296871009827b1e05a881",
+      "hash_match": true,
+      "status": "VERIFIED",
+      "sheets": {
+        "Sheet1": {
+          "rows": 4,
+          "cols": 4,
+          "headers": [
+            "Station Name",
+            "Production Capacity (Liters / Day)",
+            "Chlorine Consuming, Ton/Day",
+            "Alum Consuming, Ton/Day"
+          ],
+          "dtypes": {
+            "Station Name": "str",
+            "Production Capacity (Liters / Day)": "int64",
+            "Chlorine Consuming, Ton/Day": "float64",
+            "Alum Consuming, Ton/Day": "int64"
+          },
+          "missing_total": 0,
+          "duplicate_rows": 0,
+          "numeric_ranges": {
+            "Production Capacity (Liters / Day)": {
+              "min": 112500000.0,
+              "max": 1350000000.0
+            },
+            "Chlorine Consuming, Ton/Day": {
+              "min": 0.35,
+              "max": 4.0
+            },
+            "Alum Consuming, Ton/Day": {
+              "min": 1.0,
+              "max": 20.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "data/raw/ds005_baghdad_zenodo_22817262/data_dictionary.xlsx",
+      "size_bytes": 6140,
+      "expected_sha256": "13e7449bbc3ed103104c0e7bb9d386ed71d067c807f1f143dfdc2b52a1ed2ce5",
+      "actual_sha256": "13e7449bbc3ed103104c0e7bb9d386ed71d067c807f1f143dfdc2b52a1ed2ce5",
+      "hash_match": true,
+      "status": "VERIFIED",
+      "sheets": {
+        "Variables": {
+          "rows": 17,
+          "cols": 6,
+          "headers": [
+            "Variable",
+            "Meaning",
+            "Unit",
+            "Stage",
+            "Missing values",
+            "Notes"
+          ],
+          "dtypes": {
+            "Variable": "str",
+            "Meaning": "str",
+            "Unit": "str",
+            "Stage": "str",
+            "Missing values": "int64",
+            "Notes": "str"
+          },
+          "missing_total": 9,
+          "duplicate_rows": 0,
+          "numeric_ranges": {
+            "Missing values": {
+              "min": 0.0,
+              "max": 0.0
+            }
+          }
+        },
+        "Files": {
+          "rows": 12,
+          "cols": 4,
+          "headers": [
+            "File",
+            "Role",
+            "Records",
+            "Coverage or contents"
+          ],
+          "dtypes": {
+            "File": "str",
+            "Role": "str",
+            "Records": "float64",
+            "Coverage or contents": "str"
+          },
+          "missing_total": 2,
+          "duplicate_rows": 0,
+          "numeric_ranges": {
+            "Records": {
+              "min": 4.0,
+              "max": 1250.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "data/raw/ds005_baghdad_zenodo_22817262/README.md",
+      "size_bytes": 4091,
+      "expected_sha256": "3796e3a49921b0b82c002c5119f40000e70baffed3f63cb370c73424c68df766",
+      "actual_sha256": "3796e3a49921b0b82c002c5119f40000e70baffed3f63cb370c73424c68df766",
+      "hash_match": true,
+      "status": "VERIFIED",
+      "sheets": {}
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+[
+  {
+    "filename": "mendeley_bjcs3rsfph_v1_data.xlsx",
+    "size_bytes": 118682,
+    "sha256": "d14ca4eb737a77d2aa139f4a36f86cfffb87976dfcd15f0177f669a438c83281",
+    "sheets": {
+      "最终数据": {
+        "row_count": 1704,
+        "column_count": 10,
+        "duplicate_rows": 0,
+        "columns": [
+          {
+            "column_name": "Date",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1704,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "Water Temperature",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 267,
+            "min": 4.0,
+            "max": 32.2,
+            "mean": 19.3883,
+            "median": 20.1
+          },
+          {
+            "column_name": "Inflow",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1474,
+            "min": 90464.0,
+            "max": 193047.0,
+            "mean": 138225.2893,
+            "median": 137668.0
+          },
+          {
+            "column_name": "Turbidity",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 329,
+            "min": 7.2,
+            "max": 43.71,
+            "mean": 20.4571,
+            "median": 19.2
+          },
+          {
+            "column_name": "pH",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 66,
+            "min": 7.59,
+            "max": 8.28,
+            "mean": 7.8786,
+            "median": 7.87
+          },
+          {
+            "column_name": "Ammonia Nitrogen",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 57,
+            "min": 0.07,
+            "max": 0.7,
+            "mean": 0.2135,
+            "median": 0.19
+          },
+          {
+            "column_name": "Coagulant Dosage",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1305,
+            "min": 29.0,
+            "max": 81.3,
+            "mean": 50.8469,
+            "median": 48.855
+          },
+          {
+            "column_name": "Pre-ozonation",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 42,
+            "min": 0.48,
+            "max": 0.93,
+            "mean": 0.6864,
+            "median": 0.67
+          },
+          {
+            "column_name": "Effluent Turbidity of Sedimentation Tank",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 135,
+            "min": 0.07,
+            "max": 2.0,
+            "mean": 0.6741,
+            "median": 0.65
+          },
+          {
+            "column_name": "Effluent Turbidity of Sand Filter",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 18,
+            "min": 0.05,
+            "max": 0.22,
+            "mean": 0.1177,
+            "median": 0.11
+          }
+        ]
+      },
+      "异常统计": {
+        "row_count": 24,
+        "column_count": 3,
+        "duplicate_rows": 0,
+        "columns": [
+          {
+            "column_name": "Unnamed: 0",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 24,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "异常点数",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 20,
+            "min": 0.0,
+            "max": 48.0,
+            "mean": 19.2917,
+            "median": 16.0
+          },
+          {
+            "column_name": "占比(%)",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 20,
+            "min": 0.0,
+            "max": 2.82,
+            "mean": 1.1325,
+            "median": 0.94
+          }
+        ]
+      }
+    }
+  }
+]

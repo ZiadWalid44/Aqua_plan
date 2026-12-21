@@ -1,0 +1,190 @@
+{
+  "calibration_id": "DS001-EXP003-VAL-CONFORMAL-LOCKED-V1",
+  "calibration_policy": "LOCKED_STATIC_FULL_VALIDATION",
+  "adaptive_conformal_enabled": false,
+  "adaptive_conformal_status": "DISABLED_PENDING_EXP004",
+  "calibration_window": {
+    "start_date": "2024-04-07",
+    "end_date": "2024-12-18",
+    "source_dataset": "DS-001 (mendeley_bjcs3rsfph_v1_data.xlsx, sheet '最终数据')"
+  },
+  "target_unit_status": "UNVERIFIED_DATASET_UNITS",
+  "coagulant_identity_status": "UNVERIFIED_COAGULANT_SPECIES",
+  "methods": {
+    "wf6_sequential_rf": {
+      "model_id": "ds001_wf6_rf_v1",
+      "supported_horizons": [
+        1
+      ],
+      "calibration_source": "EXP003_H1_RECURSIVE_VALIDATION_PROXY_NOT_APPLIED",
+      "quantiles": {
+        "1": {
+          "calibration_n": 256,
+          "levels": {
+            "0.80": {
+              "alpha": 0.2,
+              "half_width_q": 4.0189,
+              "full_width_2q": 8.0378
+            },
+            "0.90": {
+              "alpha": 0.1,
+              "half_width_q": 5.4025,
+              "full_width_2q": 10.8051
+            },
+            "0.95": {
+              "alpha": 0.05,
+              "half_width_q": 6.8215,
+              "full_width_2q": 13.6431
+            }
+          }
+        }
+      },
+      "note": "WF-6 H=1 sequential tracking uses EXP002 validation residual dispersion when requested."
+    },
+    "exp003_recursive_rf": {
+      "model_id": "ds001_exp003_recursive_rf_v1",
+      "supported_horizons": [
+        1,
+        3,
+        7
+      ],
+      "quantiles": {
+        "1": {
+          "calibration_n": 256,
+          "levels": {
+            "0.80": {
+              "alpha": 0.2,
+              "half_width_q": 4.7142,
+              "full_width_2q": 9.4285
+            },
+            "0.90": {
+              "alpha": 0.1,
+              "half_width_q": 6.2395,
+              "full_width_2q": 12.4791
+            },
+            "0.95": {
+              "alpha": 0.05,
+              "half_width_q": 8.1691,
+              "full_width_2q": 16.3383
+            }
+          }
+        },
+        "3": {
+          "calibration_n": 254,
+          "levels": {
+            "0.80": {
+              "alpha": 0.2,
+              "half_width_q": 5.8916,
+              "full_width_2q": 11.7832
+            },
+            "0.90": {
+              "alpha": 0.1,
+              "half_width_q": 8.6366,
+              "full_width_2q": 17.2733
+            },
+            "0.95": {
+              "alpha": 0.05,
+              "half_width_q": 11.5583,
+              "full_width_2q": 23.1166
+            }
+          }
+        },
+        "7": {
+          "calibration_n": 250,
+          "levels": {
+            "0.80": {
+              "alpha": 0.2,
+              "half_width_q": 7.2664,
+              "full_width_2q": 14.5328
+            },
+            "0.90": {
+              "alpha": 0.1,
+              "half_width_q": 9.9927,
+              "full_width_2q": 19.9853
+            },
+            "0.95": {
+              "alpha": 0.05,
+              "half_width_q": 13.5548,
+              "full_width_2q": 27.1096
+            }
+          }
+        }
+      }
+    },
+    "persistence_baseline": {
+      "model_id": "ds001_persistence_baseline_v1",
+      "supported_horizons": [
+        1,
+        3,
+        7
+      ],
+      "quantiles": {
+        "1": {
+          "calibration_n": 256,
+          "levels": {
+            "0.80": {
+              "alpha": 0.2,
+              "half_width_q": 3.95,
+              "full_width_2q": 7.9
+            },
+            "0.90": {
+              "alpha": 0.1,
+              "half_width_q": 5.95,
+              "full_width_2q": 11.9
+            },
+            "0.95": {
+              "alpha": 0.05,
+              "half_width_q": 7.61,
+              "full_width_2q": 15.22
+            }
+          }
+        },
+        "3": {
+          "calibration_n": 256,
+          "levels": {
+            "0.80": {
+              "alpha": 0.2,
+              "half_width_q": 6.82,
+              "full_width_2q": 13.64
+            },
+            "0.90": {
+              "alpha": 0.1,
+              "half_width_q": 8.94,
+              "full_width_2q": 17.88
+            },
+            "0.95": {
+              "alpha": 0.05,
+              "half_width_q": 11.09,
+              "full_width_2q": 22.18
+            }
+          }
+        },
+        "7": {
+          "calibration_n": 256,
+          "levels": {
+            "0.80": {
+              "alpha": 0.2,
+              "half_width_q": 8.11,
+              "full_width_2q": 16.22
+            },
+            "0.90": {
+              "alpha": 0.1,
+              "half_width_q": 11.05,
+              "full_width_2q": 22.1
+            },
+            "0.95": {
+              "alpha": 0.05,
+              "half_width_q": 14.71,
+              "full_width_2q": 29.42
+            }
+          }
+        }
+      }
+    }
+  },
+  "scientific_disclaimers": [
+    "Conformal prediction intervals represent historical empirical dispersion under stationary calibration windows.",
+    "Prediction intervals are NOT engineering safety limits, jar-test tolerances, or regulatory limits.",
+    "Static conformal calibration does not guarantee nominal coverage across abrupt operating regime shifts."
+  ]
+}

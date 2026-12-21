@@ -1,0 +1,1554 @@
+[
+  {
+    "relative_path": "data/raw/ds004_moringa_zenodo_21652410/DataSet.xlsx",
+    "size_bytes": 125004,
+    "sha256": "b6195ae967fd027af62c450c505b2d71be208c6577d22d96f9bb303d4c807bbe",
+    "tables": {
+      "Planilha1": {
+        "rows": 3528,
+        "columns": 7,
+        "duplicate_rows": 0,
+        "column_details": [
+          {
+            "column_name": "Sampling date (YYYY-MM-DD)",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 22,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "Mixing speed (rpm)",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 3,
+            "min": 82.0,
+            "max": 151.0,
+            "mean": 98.8214,
+            "median": 82.0
+          },
+          {
+            "column_name": "Mixing time (s)",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 8,
+            "min": 71.0,
+            "max": 450.0,
+            "mean": 236.4643,
+            "median": 250.0
+          },
+          {
+            "column_name": "Coagulant concentration (mg/L)",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 28,
+            "min": 40.0,
+            "max": 350.0,
+            "mean": 169.8214,
+            "median": 150.0
+          },
+          {
+            "column_name": "Sedimentation time (min)",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 7,
+            "min": 0.0,
+            "max": 60.0,
+            "mean": 30.0,
+            "median": 30.0
+          },
+          {
+            "column_name": "Trial number (-)",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 3,
+            "min": 1.0,
+            "max": 3.0,
+            "mean": 2.0,
+            "median": 2.0
+          },
+          {
+            "column_name": "Turbidity (NTU)",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1433,
+            "min": 7.6,
+            "max": 293.0,
+            "mean": 60.3885,
+            "median": 40.0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "relative_path": "data/raw/ds004_moringa_zenodo_21652410/README.txt",
+    "size_bytes": 2482,
+    "sha256": "6083c91e748649771e9d667578f1a174b3cd170b23f3f8d85132c85a79d4dd37",
+    "tables": {},
+    "note": "Non-spreadsheet file (e.g., PDF/ZIP/TXT); inspect manually or extract archive."
+  },
+  {
+    "relative_path": "data/raw/ds005_baghdad_zenodo_22817262/alum_and_polymer_dosing_reference.xlsx",
+    "size_bytes": 10584,
+    "sha256": "1d01eb0f35744c983f71d3e086f8ac3a4af2923f6afee86053b2a543b6197d56",
+    "tables": {
+      "Sheet1": {
+        "rows": 6,
+        "columns": 5,
+        "duplicate_rows": 0,
+        "column_details": [
+          {
+            "column_name": "Raw Water Turbidity (NTU)",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 6,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "PST Alum Dose mg/L (M0)",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 4,
+            "min": 20.0,
+            "max": 40.0,
+            "mean": 28.3333,
+            "median": 27.5
+          },
+          {
+            "column_name": "PST Polymer Dose mg/L (M1)",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 5,
+            "min": 0.0,
+            "max": 0.2,
+            "mean": 0.0917,
+            "median": 0.075
+          },
+          {
+            "column_name": "Clarifier Alum Dose mg/L (M2B)",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 4,
+            "min": 0.0,
+            "max": 30.0,
+            "mean": 15.0,
+            "median": 15.0
+          },
+          {
+            "column_name": "Clarifier Polymer Dose mg/L (M3)",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 3,
+            "min": 0.0,
+            "max": 0.05,
+            "mean": 0.0283,
+            "median": 0.035
+          }
+        ]
+      }
+    }
+  },
+  {
+    "relative_path": "data/raw/ds005_baghdad_zenodo_22817262/chlorine_dose_target_rules.xlsx",
+    "size_bytes": 9216,
+    "sha256": "6ab2f9c90d40f887bceb56fdcc312f82565bc2a831e9b2003272efdcc288b355",
+    "tables": {
+      "Chlorine_Dose_Table": {
+        "rows": 10,
+        "columns": 5,
+        "duplicate_rows": 0,
+        "column_details": [
+          {
+            "column_name": "Temperature (°C)",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 5,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "Turbidity (NTU)",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 2,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "pH ≤ 7.5 (mg/L)",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 9,
+            "min": 1.5,
+            "max": 2.9,
+            "mean": 2.11,
+            "median": 2.05
+          },
+          {
+            "column_name": "pH 7.6–8.0 (mg/L)",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 9,
+            "min": 1.7,
+            "max": 3.4,
+            "mean": 2.41,
+            "median": 2.3
+          },
+          {
+            "column_name": "pH > 8.0 (mg/L)",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 10,
+            "min": 2.0,
+            "max": 3.8,
+            "mean": 2.79,
+            "median": 2.75
+          }
+        ]
+      }
+    }
+  },
+  {
+    "relative_path": "data/raw/ds005_baghdad_zenodo_22817262/data_dictionary.xlsx",
+    "size_bytes": 6140,
+    "sha256": "13e7449bbc3ed103104c0e7bb9d386ed71d067c807f1f143dfdc2b52a1ed2ce5",
+    "tables": {
+      "Variables": {
+        "rows": 17,
+        "columns": 6,
+        "duplicate_rows": 0,
+        "column_details": [
+          {
+            "column_name": "Variable",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 17,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "Meaning",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 17,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "Unit",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 6,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "Stage",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 3,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "Missing values",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0
+          },
+          {
+            "column_name": "Notes",
+            "dtype": "str",
+            "missing_count": 9,
+            "missing_pct": 52.94,
+            "unique_count": 6,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          }
+        ]
+      },
+      "Files": {
+        "rows": 12,
+        "columns": 4,
+        "duplicate_rows": 0,
+        "column_details": [
+          {
+            "column_name": "File",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 12,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "Role",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 6,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "Records",
+            "dtype": "float64",
+            "missing_count": 2,
+            "missing_pct": 16.67,
+            "unique_count": 9,
+            "min": 4.0,
+            "max": 1250.0,
+            "mean": 493.0,
+            "median": 48.0
+          },
+          {
+            "column_name": "Coverage or contents",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 9,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "relative_path": "data/raw/ds005_baghdad_zenodo_22817262/dosing_pump_settings.xlsx",
+    "size_bytes": 1006688,
+    "sha256": "14404f23e9a0343025ebd058c36fed2c1e5619622c6c48ba2208ba31d8b7ab9a",
+    "tables": {
+      "Water_Treatment_Data": {
+        "rows": 6,
+        "columns": 5,
+        "duplicate_rows": 0,
+        "column_details": [
+          {
+            "column_name": "Dose",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 6,
+            "min": 0.01,
+            "max": 0.2,
+            "mean": 0.0883,
+            "median": 0.075
+          },
+          {
+            "column_name": "Small Pump Stroke (0.1 Concentration)",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 6,
+            "min": 27.8,
+            "max": 556.0,
+            "mean": 245.5667,
+            "median": 208.5
+          },
+          {
+            "column_name": "Small Pump Stroke (0.2 Concentration)",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 6,
+            "min": 13.9,
+            "max": 278.0,
+            "mean": 122.7833,
+            "median": 104.25
+          },
+          {
+            "column_name": "Large Pump Stroke (0.2 Concentration)",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 6,
+            "min": 5.45,
+            "max": 109.0,
+            "mean": 48.1333,
+            "median": 40.85
+          },
+          {
+            "column_name": "Large Pump Stroke (0.1 Concentration)",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 6,
+            "min": 10.9,
+            "max": 218.0,
+            "mean": 96.2667,
+            "median": 81.7
+          }
+        ]
+      }
+    }
+  },
+  {
+    "relative_path": "data/raw/ds005_baghdad_zenodo_22817262/drinking_water_reference_limits.xlsx",
+    "size_bytes": 9564,
+    "sha256": "0e686ef226c75311e68cbf8afbe588a0a365b0ed9b7708536f3c683edb3eb6eb",
+    "tables": {
+      "Sheet1": {
+        "rows": 8,
+        "columns": 3,
+        "duplicate_rows": 0,
+        "column_details": [
+          {
+            "column_name": "Parameter",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 8,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "Unit",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 5,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "Acceptable Range",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 8,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "relative_path": "data/raw/ds005_baghdad_zenodo_22817262/jar_test_alum_dosing_data.xlsx",
+    "size_bytes": 10257,
+    "sha256": "8dac3ef529b32ca49ee7dcab5f07add5b864efac08c3b82cecfe2bd98a4f56b3",
+    "tables": {
+      "Jar_Test_Data": {
+        "rows": 86,
+        "columns": 2,
+        "duplicate_rows": 0,
+        "column_details": [
+          {
+            "column_name": "Turbidity (NTU)",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 86,
+            "min": 20.0,
+            "max": 5500.0,
+            "mean": 1338.0233,
+            "median": 615.0
+          },
+          {
+            "column_name": "Alum Dose (mg/L)",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 70,
+            "min": 5.0,
+            "max": 108.0,
+            "mean": 50.1744,
+            "median": 45.5
+          }
+        ]
+      }
+    }
+  },
+  {
+    "relative_path": "data/raw/ds005_baghdad_zenodo_22817262/kadhimiya_operational_water_quality_2022_2026.xlsx",
+    "size_bytes": 119021,
+    "sha256": "501d8ba73b969a66476697ae2b6efed1cf9bf731fd161d06c6139085ae743517",
+    "tables": {
+      "Sheet1": {
+        "rows": 1224,
+        "columns": 17,
+        "duplicate_rows": 0,
+        "column_details": [
+          {
+            "column_name": "Date",
+            "dtype": "datetime64[us]",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1224,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "(°C)_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 11,
+            "min": 18.0,
+            "max": 28.0,
+            "mean": 24.2508,
+            "median": 25.0
+          },
+          {
+            "column_name": "(°C)_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 11,
+            "min": 18.0,
+            "max": 28.0,
+            "mean": 24.281,
+            "median": 25.0
+          },
+          {
+            "column_name": "Turb(NTU)_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 119,
+            "min": 9.0,
+            "max": 860.0,
+            "mean": 40.598,
+            "median": 30.0
+          },
+          {
+            "column_name": "Turb(NTU)_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 70,
+            "min": 0.1,
+            "max": 26.0,
+            "mean": 1.0947,
+            "median": 0.9
+          },
+          {
+            "column_name": "Al_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0
+          },
+          {
+            "column_name": "Al_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 12,
+            "min": 0.02,
+            "max": 0.14,
+            "mean": 0.0348,
+            "median": 0.03
+          },
+          {
+            "column_name": "TDS_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 423,
+            "min": 320.0,
+            "max": 1019.0,
+            "mean": 576.7851,
+            "median": 542.5
+          },
+          {
+            "column_name": "TDS_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 409,
+            "min": 341.0,
+            "max": 1026.0,
+            "mean": 590.406,
+            "median": 556.0
+          },
+          {
+            "column_name": "pH_raw",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 49,
+            "min": 7.34,
+            "max": 8.1,
+            "mean": 7.8249,
+            "median": 7.8
+          },
+          {
+            "column_name": "pH_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 51,
+            "min": 6.71,
+            "max": 7.8,
+            "mean": 7.2398,
+            "median": 7.24
+          },
+          {
+            "column_name": "Chlorine_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0
+          },
+          {
+            "column_name": "Chlorine_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 104,
+            "min": 0.94,
+            "max": 4.5,
+            "mean": 2.8195,
+            "median": 3.0
+          },
+          {
+            "column_name": "Alkalinity_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 71,
+            "min": 110.0,
+            "max": 186.0,
+            "mean": 146.0686,
+            "median": 148.0
+          },
+          {
+            "column_name": "Alkalinity_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 69,
+            "min": 94.0,
+            "max": 175.0,
+            "mean": 134.0417,
+            "median": 136.0
+          },
+          {
+            "column_name": "Cond(us/cm)_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 543,
+            "min": 491.0,
+            "max": 1513.0,
+            "mean": 884.2631,
+            "median": 833.5
+          },
+          {
+            "column_name": "Cond(us/cm)_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 532,
+            "min": 522.0,
+            "max": 1533.0,
+            "mean": 904.9281,
+            "median": 855.0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "relative_path": "data/raw/ds005_baghdad_zenodo_22817262/karama_operational_water_quality_2022_2026.xlsx",
+    "size_bytes": 123860,
+    "sha256": "cf792bdabea50a7caf79e1e226fe542d1d38676d51fa5b4b4a14f9c5bd2c3a26",
+    "tables": {
+      "Sheet1": {
+        "rows": 1130,
+        "columns": 17,
+        "duplicate_rows": 0,
+        "column_details": [
+          {
+            "column_name": "Date",
+            "dtype": "object",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1130,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "(°C)_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 26,
+            "min": 10.0,
+            "max": 35.0,
+            "mean": 22.6761,
+            "median": 23.0
+          },
+          {
+            "column_name": "(°C)_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 27,
+            "min": 9.0,
+            "max": 35.0,
+            "mean": 22.5416,
+            "median": 23.0
+          },
+          {
+            "column_name": "Turb(NTU)_raw",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 102,
+            "min": 4.7,
+            "max": 1660.0,
+            "mean": 62.8794,
+            "median": 35.0
+          },
+          {
+            "column_name": "Turb(NTU)_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 57,
+            "min": 0.3,
+            "max": 34.0,
+            "mean": 2.2865,
+            "median": 2.1
+          },
+          {
+            "column_name": "Al_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0
+          },
+          {
+            "column_name": "Al_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 15,
+            "min": 0.03,
+            "max": 0.17,
+            "mean": 0.0764,
+            "median": 0.07
+          },
+          {
+            "column_name": "TDS_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 392,
+            "min": 291.0,
+            "max": 953.0,
+            "mean": 485.085,
+            "median": 446.0
+          },
+          {
+            "column_name": "TDS_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 381,
+            "min": 292.0,
+            "max": 948.0,
+            "mean": 488.3947,
+            "median": 450.0
+          },
+          {
+            "column_name": "pH_raw",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 46,
+            "min": 7.65,
+            "max": 8.3,
+            "mean": 8.0549,
+            "median": 8.1
+          },
+          {
+            "column_name": "pH_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 46,
+            "min": 7.12,
+            "max": 8.0,
+            "mean": 7.5496,
+            "median": 7.5
+          },
+          {
+            "column_name": "Chlorine_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0
+          },
+          {
+            "column_name": "Chlorine_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 200,
+            "min": 1.0,
+            "max": 4.71,
+            "mean": 2.5789,
+            "median": 2.5
+          },
+          {
+            "column_name": "Alkalinity_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 69,
+            "min": 115.0,
+            "max": 199.0,
+            "mean": 151.3965,
+            "median": 151.0
+          },
+          {
+            "column_name": "Alkalinity_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 69,
+            "min": 105.0,
+            "max": 189.0,
+            "mean": 142.5425,
+            "median": 143.0
+          },
+          {
+            "column_name": "Cond(us/cm)_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 482,
+            "min": 526.0,
+            "max": 1465.0,
+            "mean": 859.4929,
+            "median": 816.5
+          },
+          {
+            "column_name": "Cond(us/cm)_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 505,
+            "min": 530.0,
+            "max": 1458.0,
+            "mean": 865.608,
+            "median": 828.0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "relative_path": "data/raw/ds005_baghdad_zenodo_22817262/README.md",
+    "size_bytes": 4091,
+    "sha256": "3796e3a49921b0b82c002c5119f40000e70baffed3f63cb370c73424c68df766",
+    "tables": {},
+    "note": "Non-spreadsheet file (e.g., PDF/ZIP/TXT); inspect manually or extract archive."
+  },
+  {
+    "relative_path": "data/raw/ds005_baghdad_zenodo_22817262/resafa_operational_water_quality_2022_2026.xlsx",
+    "size_bytes": 128226,
+    "sha256": "4a56d926fc842801aec588a081ecceda3add06ba9783e0a11ae80b00b1c52ecc",
+    "tables": {
+      "Unified": {
+        "rows": 1250,
+        "columns": 17,
+        "duplicate_rows": 0,
+        "column_details": [
+          {
+            "column_name": "Date",
+            "dtype": "datetime64[us]",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1250,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "(°C)_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 23,
+            "min": 9.0,
+            "max": 32.0,
+            "mean": 21.7952,
+            "median": 23.0
+          },
+          {
+            "column_name": "(°C)_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 23,
+            "min": 11.0,
+            "max": 33.0,
+            "mean": 22.9512,
+            "median": 24.0
+          },
+          {
+            "column_name": "Turb(NTU)_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 81,
+            "min": 12.0,
+            "max": 1600.0,
+            "mean": 54.8352,
+            "median": 40.0
+          },
+          {
+            "column_name": "Turb(NTU)_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 113,
+            "min": 0.1,
+            "max": 8.9,
+            "mean": 1.5971,
+            "median": 1.2
+          },
+          {
+            "column_name": "Al_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0
+          },
+          {
+            "column_name": "Al_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 20,
+            "min": 0.02,
+            "max": 0.24,
+            "mean": 0.1026,
+            "median": 0.1
+          },
+          {
+            "column_name": "TDS_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 331,
+            "min": 329.0,
+            "max": 903.0,
+            "mean": 525.7832,
+            "median": 509.5
+          },
+          {
+            "column_name": "TDS_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 339,
+            "min": 332.0,
+            "max": 842.0,
+            "mean": 527.3952,
+            "median": 510.0
+          },
+          {
+            "column_name": "pH_raw",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 61,
+            "min": 7.54,
+            "max": 8.34,
+            "mean": 8.076,
+            "median": 8.1
+          },
+          {
+            "column_name": "pH_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 66,
+            "min": 7.22,
+            "max": 8.09,
+            "mean": 7.79,
+            "median": 7.81
+          },
+          {
+            "column_name": "Chlorine_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0
+          },
+          {
+            "column_name": "Chlorine_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 171,
+            "min": 0.01,
+            "max": 4.7,
+            "mean": 1.2615,
+            "median": 1.22
+          },
+          {
+            "column_name": "Alkalinity_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 45,
+            "min": 116.0,
+            "max": 167.0,
+            "mean": 147.4928,
+            "median": 149.0
+          },
+          {
+            "column_name": "Alkalinity_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 42,
+            "min": 118.0,
+            "max": 159.0,
+            "mean": 140.6872,
+            "median": 142.0
+          },
+          {
+            "column_name": "Cond(us/cm)_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 450,
+            "min": 491.0,
+            "max": 1327.0,
+            "mean": 783.7048,
+            "median": 760.5
+          },
+          {
+            "column_name": "Cond(us/cm)_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 444,
+            "min": 495.0,
+            "max": 1247.0,
+            "mean": 786.2168,
+            "median": 760.5
+          }
+        ]
+      }
+    }
+  },
+  {
+    "relative_path": "data/raw/ds005_baghdad_zenodo_22817262/station_capacity_and_chemical_consumption.xlsx",
+    "size_bytes": 9562,
+    "sha256": "c4f872c4d3d2fd69b43f6931afbb6d8f4a8630fe68d296871009827b1e05a881",
+    "tables": {
+      "Sheet1": {
+        "rows": 4,
+        "columns": 4,
+        "duplicate_rows": 0,
+        "column_details": [
+          {
+            "column_name": "Station Name",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 4,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "Production Capacity (Liters / Day)",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 4,
+            "min": 112500000.0,
+            "max": 1350000000.0,
+            "mean": 646125000.0,
+            "median": 561000000.0
+          },
+          {
+            "column_name": "Chlorine Consuming, Ton/Day",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 4,
+            "min": 0.35,
+            "max": 4.0,
+            "mean": 2.025,
+            "median": 1.875
+          },
+          {
+            "column_name": "Alum Consuming, Ton/Day",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 3,
+            "min": 1.0,
+            "max": 20.0,
+            "mean": 10.75,
+            "median": 11.0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "relative_path": "data/raw/ds005_baghdad_zenodo_22817262/tarmyya_operational_water_quality_2022_2026.xlsx",
+    "size_bytes": 111328,
+    "sha256": "6358527fcbfe0c513deb46f9b432f4f8004376a6271b4fa9d7bca5cea88027a8",
+    "tables": {
+      "Sheet1": {
+        "rows": 1206,
+        "columns": 17,
+        "duplicate_rows": 0,
+        "column_details": [
+          {
+            "column_name": "Date",
+            "dtype": "datetime64[us]",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1206,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "(°C)_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 20,
+            "min": 14.0,
+            "max": 33.0,
+            "mean": 23.4411,
+            "median": 24.0
+          },
+          {
+            "column_name": "(°C)_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 19,
+            "min": 14.0,
+            "max": 32.0,
+            "mean": 23.005,
+            "median": 23.0
+          },
+          {
+            "column_name": "Turb(NTU)_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 58,
+            "min": 10.0,
+            "max": 2000.0,
+            "mean": 52.034,
+            "median": 35.0
+          },
+          {
+            "column_name": "Turb(NTU)_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 93,
+            "min": 0.2,
+            "max": 130.0,
+            "mean": 1.2312,
+            "median": 0.9
+          },
+          {
+            "column_name": "Al_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0
+          },
+          {
+            "column_name": "Al_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 19,
+            "min": 0.01,
+            "max": 0.19,
+            "mean": 0.1221,
+            "median": 0.12
+          },
+          {
+            "column_name": "TDS_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 103,
+            "min": 270.0,
+            "max": 690.0,
+            "mean": 447.1509,
+            "median": 431.0
+          },
+          {
+            "column_name": "TDS_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 93,
+            "min": 290.0,
+            "max": 630.0,
+            "mean": 433.1235,
+            "median": 430.0
+          },
+          {
+            "column_name": "pH_raw",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 10,
+            "min": 7.4,
+            "max": 8.3,
+            "mean": 8.0786,
+            "median": 8.1
+          },
+          {
+            "column_name": "pH_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 8,
+            "min": 7.4,
+            "max": 8.1,
+            "mean": 7.819,
+            "median": 7.8
+          },
+          {
+            "column_name": "Chlorine_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0
+          },
+          {
+            "column_name": "Chlorine_final",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 30,
+            "min": 0.2,
+            "max": 4.0,
+            "mean": 1.0813,
+            "median": 1.1
+          },
+          {
+            "column_name": "Alkalinity_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 62,
+            "min": 83.0,
+            "max": 162.0,
+            "mean": 122.7264,
+            "median": 122.0
+          },
+          {
+            "column_name": "Alkalinity_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 62,
+            "min": 80.0,
+            "max": 154.0,
+            "mean": 116.1194,
+            "median": 116.0
+          },
+          {
+            "column_name": "Cond(us/cm)_raw",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 144,
+            "min": 430.0,
+            "max": 1040.0,
+            "mean": 707.4046,
+            "median": 690.0
+          },
+          {
+            "column_name": "Cond(us/cm)_final",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 134,
+            "min": 460.0,
+            "max": 1000.0,
+            "mean": 688.7927,
+            "median": 684.0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "relative_path": "data/raw/mendeley_bjcs3rsfph_v1_data.xlsx",
+    "size_bytes": 118682,
+    "sha256": "d14ca4eb737a77d2aa139f4a36f86cfffb87976dfcd15f0177f669a438c83281",
+    "tables": {
+      "最终数据": {
+        "rows": 1704,
+        "columns": 10,
+        "duplicate_rows": 0,
+        "column_details": [
+          {
+            "column_name": "Date",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1704,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "Water Temperature",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 267,
+            "min": 4.0,
+            "max": 32.2,
+            "mean": 19.3883,
+            "median": 20.1
+          },
+          {
+            "column_name": "Inflow",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1474,
+            "min": 90464.0,
+            "max": 193047.0,
+            "mean": 138225.2893,
+            "median": 137668.0
+          },
+          {
+            "column_name": "Turbidity",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 329,
+            "min": 7.2,
+            "max": 43.71,
+            "mean": 20.4571,
+            "median": 19.2
+          },
+          {
+            "column_name": "pH",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 66,
+            "min": 7.59,
+            "max": 8.28,
+            "mean": 7.8786,
+            "median": 7.87
+          },
+          {
+            "column_name": "Ammonia Nitrogen",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 57,
+            "min": 0.07,
+            "max": 0.7,
+            "mean": 0.2135,
+            "median": 0.19
+          },
+          {
+            "column_name": "Coagulant Dosage",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 1305,
+            "min": 29.0,
+            "max": 81.3,
+            "mean": 50.8469,
+            "median": 48.855
+          },
+          {
+            "column_name": "Pre-ozonation",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 42,
+            "min": 0.48,
+            "max": 0.93,
+            "mean": 0.6864,
+            "median": 0.67
+          },
+          {
+            "column_name": "Effluent Turbidity of Sedimentation Tank",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 135,
+            "min": 0.07,
+            "max": 2.0,
+            "mean": 0.6741,
+            "median": 0.65
+          },
+          {
+            "column_name": "Effluent Turbidity of Sand Filter",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 18,
+            "min": 0.05,
+            "max": 0.22,
+            "mean": 0.1177,
+            "median": 0.11
+          }
+        ]
+      },
+      "异常统计": {
+        "rows": 24,
+        "columns": 3,
+        "duplicate_rows": 0,
+        "column_details": [
+          {
+            "column_name": "Unnamed: 0",
+            "dtype": "str",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 24,
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null
+          },
+          {
+            "column_name": "异常点数",
+            "dtype": "int64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 20,
+            "min": 0.0,
+            "max": 48.0,
+            "mean": 19.2917,
+            "median": 16.0
+          },
+          {
+            "column_name": "占比(%)",
+            "dtype": "float64",
+            "missing_count": 0,
+            "missing_pct": 0.0,
+            "unique_count": 20,
+            "min": 0.0,
+            "max": 2.82,
+            "mean": 1.1325,
+            "median": 0.94
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "runs": [
+    {
+      "dataset_code": "DS-001",
+      "source_filename": "mendeley_bjcs3rsfph_v1_data.xlsx",
+      "sheet_name": "最终数据",
+      "run_id": 1,
+      "total_rows": 1704,
+      "accepted_rows": 1704,
+      "warning_rows": 0,
+      "error_rows": 0,
+      "normalized_total": 1704,
+      "normalized_eligible": 1704,
+      "file_sha256": "d14ca4eb737a77d2aa139f4a36f86cfffb87976dfcd15f0177f669a438c83281"
+    },
+    {
+      "dataset_code": "DS-004",
+      "source_filename": "DataSet.xlsx",
+      "sheet_name": "Planilha1",
+      "run_id": 2,
+      "total_rows": 3528,
+      "accepted_rows": 3528,
+      "warning_rows": 0,
+      "error_rows": 0,
+      "normalized_total": 3528,
+      "normalized_eligible": 3528,
+      "file_sha256": "b6195ae967fd027af62c450c505b2d71be208c6577d22d96f9bb303d4c807bbe"
+    },
+    {
+      "dataset_code": "DS-005",
+      "source_filename": "kadhimiya_operational_water_quality_2022_2026.xlsx",
+      "sheet_name": "Sheet1",
+      "run_id": 3,
+      "total_rows": 1224,
+      "accepted_rows": 1224,
+      "warning_rows": 0,
+      "error_rows": 0,
+      "normalized_total": 1224,
+      "normalized_eligible": 1224,
+      "file_sha256": "501d8ba73b969a66476697ae2b6efed1cf9bf731fd161d06c6139085ae743517"
+    },
+    {
+      "dataset_code": "DS-005",
+      "source_filename": "karama_operational_water_quality_2022_2026.xlsx",
+      "sheet_name": "Sheet1",
+      "run_id": 4,
+      "total_rows": 1130,
+      "accepted_rows": 1130,
+      "warning_rows": 0,
+      "error_rows": 0,
+      "normalized_total": 1130,
+      "normalized_eligible": 1130,
+      "file_sha256": "cf792bdabea50a7caf79e1e226fe542d1d38676d51fa5b4b4a14f9c5bd2c3a26"
+    },
+    {
+      "dataset_code": "DS-005",
+      "source_filename": "resafa_operational_water_quality_2022_2026.xlsx",
+      "sheet_name": "Unified",
+      "run_id": 5,
+      "total_rows": 1250,
+      "accepted_rows": 1250,
+      "warning_rows": 0,
+      "error_rows": 0,
+      "normalized_total": 1250,
+      "normalized_eligible": 1250,
+      "file_sha256": "4a56d926fc842801aec588a081ecceda3add06ba9783e0a11ae80b00b1c52ecc"
+    },
+    {
+      "dataset_code": "DS-005",
+      "source_filename": "tarmyya_operational_water_quality_2022_2026.xlsx",
+      "sheet_name": "Sheet1",
+      "run_id": 6,
+      "total_rows": 1206,
+      "accepted_rows": 1205,
+      "warning_rows": 1,
+      "error_rows": 0,
+      "normalized_total": 1206,
+      "normalized_eligible": 1205,
+      "file_sha256": "6358527fcbfe0c513deb46f9b432f4f8004376a6271b4fa9d7bca5cea88027a8"
+    }
+  ]
+}

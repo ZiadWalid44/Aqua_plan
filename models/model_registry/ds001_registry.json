@@ -1,0 +1,137 @@
+{
+  "registry_version": "1.0.0",
+  "generated_at_utc": "2026-12-14T19:31:03.682608+00:00",
+  "dataset": {
+    "dataset_id": "DS-001",
+    "doi": "10.17632/bjcs3rsfph.1",
+    "sheet_name": "最终数据",
+    "raw_sha256": "d14ca4eb737a77d2aa139f4a36f86cfffb87976dfcd15f0177f669a438c83281",
+    "total_rows": 1704,
+    "date_range": [
+      "2021-01-01",
+      "2025-08-31"
+    ],
+    "target_column": "Coagulant Dosage",
+    "target_unit": "dataset_units_unverified",
+    "coagulant_species": "unverified_coagulant_species"
+  },
+  "models": {
+    "wf6_sequential_rf": {
+      "model_id": "ds001_wf6_rf_v1",
+      "model_version": "1.0.0",
+      "experiment_id": "DS001-EXP002",
+      "artifact_relpath": "models/trained/ds001/wf6_random_forest_v1.joblib",
+      "artifact_sha256": "6c76c31379c0c89d4a11f0b73b43f8a395d270672b31375612e4f84426305de2",
+      "algorithm": "RandomForestRegressor(n_estimators=300, min_samples_leaf=2, random_state=42)",
+      "feature_order": [
+        "Water Temperature",
+        "Inflow",
+        "Turbidity",
+        "pH",
+        "Ammonia Nitrogen",
+        "Pre-ozonation",
+        "Coagulant_Dosage_lag1",
+        "Coagulant_Dosage_roll7_mean",
+        "Coagulant_Dosage_roll30_mean",
+        "Turbidity_lag1",
+        "Inflow_lag1"
+      ],
+      "supported_horizons": [
+        1
+      ],
+      "holdout_test_metrics": {
+        "window": [
+          "2024-12-19",
+          "2025-08-31"
+        ],
+        "n": 256,
+        "mae": 2.142,
+        "rmse": 2.987,
+        "r2": 0.6916,
+        "mean_residual": 0.217,
+        "underprediction_pct": 52.7
+      }
+    },
+    "exp003_recursive_rf": {
+      "model_id": "ds001_exp003_recursive_rf_v1",
+      "model_version": "1.0.0",
+      "experiment_id": "DS001-EXP003",
+      "artifact_relpath": "models/trained/ds001/exp003_recursive_rf_v1.joblib",
+      "artifact_sha256": "bc974a52e03647445444c6b669f7486a740a042fcac4c1007606d18982361686",
+      "algorithm": "Recursive RandomForestRegressor(n_estimators=300, min_samples_leaf=2, random_state=42)",
+      "feature_order": [
+        "Dosage_lag0",
+        "Dosage_lag1",
+        "Dosage_diff1",
+        "Dosage_roll7_mean",
+        "Dosage_roll30_mean"
+      ],
+      "supported_horizons": [
+        1,
+        3,
+        7
+      ],
+      "holdout_test_metrics": {
+        "window": [
+          "2024-12-19",
+          "2025-08-31"
+        ],
+        "H1": {
+          "n": 256,
+          "mae": 2.661,
+          "rmse": 3.716,
+          "r2": 0.5228
+        },
+        "H3": {
+          "n": 254,
+          "mae": 3.459,
+          "rmse": 4.574,
+          "r2": 0.2782
+        },
+        "H7": {
+          "n": 250,
+          "mae": 3.944,
+          "rmse": 5.266,
+          "r2": 0.0199
+        }
+      }
+    },
+    "persistence_baseline": {
+      "model_id": "ds001_persistence_baseline_v1",
+      "model_version": "1.0.0",
+      "experiment_id": "DS001-EXP003",
+      "is_trained_ml_model": false,
+      "supported_horizons": [
+        1,
+        3,
+        7
+      ],
+      "holdout_test_metrics": {
+        "window": [
+          "2024-12-19",
+          "2025-08-31"
+        ],
+        "H1": {
+          "n": 256,
+          "mae": 2.566,
+          "rmse": 3.628,
+          "r2": 0.5451
+        },
+        "H3": {
+          "n": 256,
+          "mae": 3.275,
+          "rmse": 4.46,
+          "r2": 0.3125
+        },
+        "H7": {
+          "n": 256,
+          "mae": 4.184,
+          "rmse": 5.358,
+          "r2": 0.008
+        }
+      }
+    }
+  },
+  "calibration_artifact_relpath": "models/trained/ds001/exp003_conformal_calibration_v1.json",
+  "calibration_artifact_sha256": "ccc7d7786752e8f37498ab1dc94b621b428686f52d14eaa2d2ebda22fb046390"
+}

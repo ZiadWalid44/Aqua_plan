@@ -1,0 +1,9 @@
+# Data Acquisition & Verification Log — AquaPlan
+
+| Date (UTC) | Dataset ID | Action | Status | Details / Checksum |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-14 | **DS-001** | Binary download & schema inspection (`mendeley_bjcs3rsfph_v1_data.xlsx`) | **Acquired & Inspected** | `118,682 bytes`, SHA-256: `d14ca4eb737a77d2aa139f4a36f86cfffb87976dfcd15f0177f669a438c83281`, `1,704` daily rows × `10` cols + `24`-row anomaly sheet. |
+| 2026-12-14 | **DS-002** | Repository & DOI verification (`10.25954/8JB6-VY60`) | **Verified Online** | Confirmed Water Research Australia Project 1061 (SA Water / Mary Drikas) on Research Data Australia (`561170`); queued for local save in `data/raw/ds002_wra_1061/`. |
+| 2026-12-14 | **DS-003** | Repository & DOI verification (`10.5285/98148025-e8ef-40f9-907e-dae8b28106d2`) | **Verified Online (Auth Required)** | Confirmed NERC EIDC UK decentralised ultrafiltration trial (Nov 2019–Feb 2020); requires free EIDC user login for ZIP download. |
+| 2026-12-14 | **DS-004** | Repository & DOI verification (`10.5281/zenodo.21652410`) | **Verified Online (Zenodo API Ready)** | Confirmed Zenodo record `21652410` (*Moringa oleifera* river-water jar test, Donadel & Oliveira, 2026); queued via `scripts/acquire_portfolio_sprint.ps1`. |
+| 2026-12-14 | **DS-005** | Repository & DOI verification (`10.5281/zenodo.22817262`) | **Verified Online (Quarantined)** | Confirmed Zenodo record `22817262` (Baghdad 4-plant dataset, 4,810 station-days + dosing rule tables); queued via `scripts/acquire_portfolio_sprint.ps1` with mandatory rule-leakage check before ML approval. |
